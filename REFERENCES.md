@@ -1,4 +1,4 @@
-# Kaynakça
+# References
 
 - Çildan, C. ve diğ. (2012). Sosyal Medyanın Polistik Katılım ve Hareketleri Rolü. Akademik Bilişim.
 - Mutlu, E. (1992). Kitle İletişim Kuramları ve Türkiye’de Basın Yayın Eğitimi. Ankara: Ankara Üniversitesi Basın Yayın Yüksek Okulu Yıllığı (1991-1992).
@@ -63,7 +63,7 @@
 - Özekes S. Veri madenciliği modelleri ve uygulama alanları. İstanbul Ticaret Üniversitesi Dergisi 2003;3:65-82.
 - Ramkumar GD, Swami A. Clustering Data Without Distance Functions. IEEE Bulletin of the Technical Committee on Data Engineering 1998;21(1):9-14.
 
-## İnternet kaynakları
+## Online sources
 
 - www.slideshare.net, erişim tarihi: 15 Mart 2025
 - http://www.tuik.gov.tr/Start.do , 15 Mart 2025

@@ -1,6 +1,6 @@
 # Data
 
-The survey data is not included in this repository, for privacy reasons. The code expects a file named `anketcevaplari.xlsx` in this folder, with one participant per row and at least these columns (the names must match exactly):
+The survey data is not included in this repository, for privacy reasons. The code expects a file named `survey_responses.xlsx` in this folder, with one participant per row and at least these columns (the names must match exactly):
 
 - Paylaşımlarınızın beğeni ve yorum alması sizin için ne kadar önemli?
 - Sosyal medyada geçirdiğiniz süreyi kısıtlamak ister misiniz?
@@ -12,4 +12,4 @@ The survey data is not included in this repository, for privacy reasons. The cod
 - Sosyal medya kullanmadığınız günlerde kendinizi nasıl hissediyorsunuz?
 - Sosyal medya bağımlısı olduğunuzu düşünüyor musunuz?
 
-By default, `tek.ipynb` selects index 41. If your file has fewer rows, change the `kisi_index` value.
+By default, `single_response_analysis.ipynb` selects index 41. If your file has fewer rows, change the `row_index` value.

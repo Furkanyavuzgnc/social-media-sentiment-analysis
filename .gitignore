@@ -1,4 +1,4 @@
-# Anket verisi ve analiz çıktıları paylaşılmaz
+# Survey data and analysis outputs are not shared
 *.xlsx
 *.xls
 *.csv
@@ -9,5 +9,5 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 
-# Geçici Office dosyaları
+# Temporary Office files
 ~$*
