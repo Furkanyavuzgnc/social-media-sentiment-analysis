@@ -17,6 +17,7 @@ Proje, 100 kişilik bir sosyal medya kullanım anketinin yanıtlarını üç duy
 | `kod/tek.ipynb` | Seçilen tek bir satırın analizi |
 | `veri/README.md` | Kodun beklediği veri dosyası ve sütunlar |
 | `tez/bitirme_projesi_tez.pdf` | Bitirme projesi tezi |
+| `makale/README.md` | Bu projeden çıkan kongre makalesinin tanıtımı (İngilizce) |
 | `KAYNAKCA.md` | Kaynakça |
 
 ## Kurulum
@@ -45,3 +46,5 @@ Anket verisi, katılımcıların gizliliği nedeniyle paylaşılmamıştır. Not
 ## Yayın
 
 Nagib Zadeh, S., Yaman Atcı, Ş., Genç, F. Y. (2025). *Social Media Analysis with Natural Language Processing*. 11. International Palandoken Scientific Studies Congress, 20-21 Haziran 2025, Erzurum, s. 498-509. ISBN 978-625-378-254-2.
+
+Makale hakkında (İngilizce): [makale/README.md](makale/README.md)
