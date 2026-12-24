@@ -1,0 +1,13 @@
+# Anket verisi ve analiz çıktıları paylaşılmaz
+*.xlsx
+*.xls
+*.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Geçici Office dosyaları
+~$*

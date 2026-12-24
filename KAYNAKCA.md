@@ -1,0 +1,73 @@
+# Kaynakça
+
+- Çildan, C. ve diğ. (2012). Sosyal Medyanın Polistik Katılım ve Hareketleri Rolü. Akademik Bilişim.
+- Mutlu, E. (1992). Kitle İletişim Kuramları ve Türkiye’de Basın Yayın Eğitimi. Ankara: Ankara Üniversitesi Basın Yayın Yüksek Okulu Yıllığı (1991-1992).
+- Vivian, J. (1999). Media of Mass Communication. Boston: Allyn and Bacon.
+- Aktaş, H, ve Ulutaş, S.(2010). “Tekno Nevrotik Kaçış: Web 2.0”, Yeditepe Üniversitesi İletişim Fakültesi İletişim Çalışmaları Dergisi, No:12, ss.126-147.
+- Bauman, Z. (2006), Küreselleşme. Yılmaz, A. (çev.). 2. Basım, İstanbul: Ayrıntı Yayınları.
+- Gönenli, G. ve Hürmeriç, P(2012). “Sosyal Medya: Bir Alan Çalışması Olarak Facebook Kullanımı”, Sosyal Medya/Akademi. İstanbul: Beta Yayıncılık.
+- Hazar, M. (2011). “Sosyal Medya Bağımlılığı-Bir Alan Çalışması”, İletişim Kuram ve Araştırma Dergisi, Sayı: 32, ss.151-175.
+- Bulunmaz, B. (2011). “Otomotiv Sektöründe Sosyal Medyanın Kullanımı ve Fiat Örneği”, Global Media Journal, Cilt:2, Sayı:3, ss.19-50.
+- Toprak, A. ve diğ. (2009) Toplumsal Paylaşım Ağı Facebook: Görülüyorum Öyleyse Varım”, İstanbul: Kalkedon Yayınları.
+- Constantinides, E. Ve Fountain, S. J. (2008), Web 2.0: Conceptual Foundations and Marketing Issues. Journal of Direct, Data and Digital Marketing Practice, Vol: 9, No: 3, pp. 231-244.
+- Kaplan, A.M. ve Haenlein, M. (2010). Users of The World, Unite! The Challenges and Opportunities of Social Media. Business Horizons, Vol: 53, No:1, pp.59-68.
+- Akar, E. (2010). “Sanal Toplulukların Bir Türü Olarak Sosyal ağ Siteleri – Bir Pazarlama İletişimi Kanalı Olarak İşleyişi”, Anadolu Üniversitesi Sosyal Bilimler Dergisi, Cilt:10, Sayı:1, ss.107-122.
+- Dabner, N.(2012). “Breaking Ground” in the Use of Social Media: A Case Study of a University Earthquake Response to Inform Educational Design with Facebook”, Internet and Higher Education, Vol:15, No:1, pp.69-78.
+- Lietsala, K. ve Sirkkunen, E. (2008). Social Media: Introduction to The Tools And Processes of Participatory Economy, Finland: Tampere University Press
+- Safko, L. ve Brake, D. K.(2009). The Social Media Bible, John Wıley & Sons Inc.,
+- Yavuz M.C. ve Haseki M.İ.(2012). "Konaklama İşletmelerinde E-Pazarlama Uygulamaları: E-Medya Araçları Temelinde Bir Model Önerisi", Çağ Üniversitesi Sosyal Bilimler Dergisi, Cilt.9, ss.116-137.
+- Lester, D. H.(2012). “Social Media: Changing Advertising Education”, Online Journal of Communication and Media Technologies, Vol:2, No:1, pp.116-124.
+- Sin, S. S., Nor, K. M., & Al-Agaga, A. M. (2012). Factors Affecting Malaysian young consumers’ online purchase intention in social media websites.Procedia-Social and Behavioral Sciences, Sayı: 40, 326-333.
+- Kerpen, D. (2011). Likeable Social Media-How to Delight Your Customers, Create an Irresistible Brand, And Be Generally Amazing on Facebook (and Other Social Network), McGraw-Hill Books.
+- Akıncı V., Z. Beril, ve Bat, M.(2010). “Yeni Bir İletişim Ortamı Olarak Sosyal Medya: Ege Üniversitesi İletişim Fakültesine Yönelik Bir Araştırma”, Journal of Yasar University, 20 (5), ss.3348-3382.
+- Toprak, A., Yıldırım, A., Aygül, E., Binark, M., Börekçi, S. ve Çomu, T. (2009). Toplumsal Paylaşım Ağı Facebook: “Görülüyorum öyleyse varım!”. İstanbul: Kalkedon Yayınları
+- Arslan, M. (2004). Dini Toplumsallaşma ve Temel Etkenleri: Türk Geç Ergenleri Arasında Uygulamalı Bir Araştırma. Akademik Araştırmalar Dergisi (31), 61-68.
+- Asan, A. (2012). “Eğitimde Bir Yeni Yönelim Alanı: Sosyal Medya”, Hepimiz Globaliz Hepimiz Yereliz, İstanbul: Alfa Yayınları
+- Evans, D. (2012). Social Media Marketing An Hour A Day, John Wıley & Sons Inc., Second Edition,
+- Demir, Ş.Ş.ve Kozak, M. (2013).Tüketici Davranışları. Ankara: Detay Yayıncılık.
+- Tuten, T. L. (2008). Advertising 2.0: Social Media Marketing in a Web 2.0 World, Praeger, United States of America.
+- Barrett, O.B. ve Braham, P. (1995), Media, Knowledge and Power, London: Routledge.
+- Balta Peltekoğlu, F. (2012). “Sosyal Medya Sosyal Değişim”, Sosyal Medya Akademi, İstanbul: Beta Yayıncılık.
+- Aydoğan, F. (2010). ‘İkinci Medya Çağı’nda Gözetim ile Kamusal Alan Paradoksunda İnternet’. İstanbul: Alfa Yayınları.
+- Zafarmand, N. (2010). Halkla İlişkiler Alanında Yeni Mecra ve Uygulamaların Yeri ve Önemi: Sosyal Medya ve Pr2.0, Yayınlamış Yüksek Lisans Tezi. Ankara: Gazi Üniversitesi SBE.
+- Nash, K.M. (2009), Social Media in the workplace: New Technology, old Problems, Employment Law. S.7-8.
+- Babacan, M.E., İ. Haşlak ve İ. Hira(2011). Sosyal Medya ve Arap Baharı.akademik incelemeler dergisi. Cilt:6, Sayı:2.
+- Bostancı, M. (2010), Sosyal Medyanın Gelişimi ve İletişim Fakültesi Öğrencilerinin Sosyal Medya Kullanım Alışkanlıkları, Yayınlanmış Yüksek Lisans Tezi, Kayseri: Erciyes Üniversitesi SBE.
+- Sarı, M. (2014). Sosyal Medyanın Sosyal Hareketler Üzerindeki Etkisi: Gezi Parkı Platformu Örneği. Yüksek Lisans Tezi. Elazığ: Fırat Üniversitesi SBE
+- Tosun, G. (2013). Sosyal Medyanın Yazılı Basında Gündem Oluşturmadaki Rolü (Örnek Çalışma: Twitter), Yayınlanmış Yüksek Lisans Tezi, İstanbul: İstanbul Aydın Üniversitesi SBE.
+- Genç, H. (2010). “İnternetteki Etkileşim Merkezi Sosyal Ağlar ve e-iş 2.0 Uygulamaları”, Akademik Bilişim Konferansı Muğla: Muğla Üniversitesi.
+- Zarrella, D. (2010). The Social Media Marketing Book. " O'Reilly Media, Inc."
+- Richardson, W. (2009), Blogs, Wikis, Podcasts and Other Powerful Web Tools for Classrooms. USA: Corwin Press, A SAGE Company.
+- Aslan, P. (2011), Halkla İlişkilerde Yeni Eğilimler: Sosyal Medya, Yayınlanmış Yüksek Lisans Tezi, İstanbul: Marmara Üniversitesi SBE.
+- Holotescu, C. ve Gabriela G. (2010), “Learning to Microblog and Microblogging to Learn”, The 6th International Scientific Conference Learning and Software for Education. Bükreş.
+- Bell, A. (2009), “Exploring Web 2.0: Second Generation Interactive Tools -Blogs, Podcasts, Wikis, Networking, Virtual Worlds, and More”, Georgetown: Katy Crossing Press
+- Topbaş, H. ve Işık, U. (2014). Kurgu ile Gerçeklik Arasında Gezi Parkı Eylemleri ve Soysal Medya, Birey ve Toplum Dergisi, Cilt: 4, Sayı:7.
+- Babacan, M.E. (2014). Sosyal Medya Sonrası Yeni Toplumsal Hareketler. Birey ve Toplum Dergisi, Cilt: 4, Sayı:7.
+- Bozkurt, V. (2000) ‘Gözetim ve İnternet: Özel Yaşamın Sonu mu?’, Birikim Dergisi. Sayı 136, s.s. 69-74
+- Fayyad U, Piatetsky-Shapiro G, Smyth P. From data mining to knowledge discovery in databases. AI Magazine 1996;3(17):37-54.
+- Jing L. Data mining and its applications in higher education. New Directions For Institutional Research 2002;113:17-36.
+- Glymour C, Madigan D, Pregibon D, Smyth P. Statistical Themes and Lessons for Data Mining. Data Mining and Knowledge Discovery 1997;1:11-28.
+- Oğuzlar A. Veri ön işleme. Erciyes Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi 2003;21:67-76.
+- Gürsakal, N. (2001). Sosyal Bilimlerde Araştırma Yöntemleri. Bursa: VİPAŞ.
+- Özkan, Y. (2016). Veri Madenciliği Yöntemleri. İstanbul: Papatya Bilim.
+- Silahtaroğlu, G. (2016). Veri Madenciliği: Kavram ve Algoritmaları. İstanbul: Papatya Bilim
+- Frawley, J. W., Piatetsky-shapir, G., & Matheus, C. (1992). Knowledge Discovery in Databases: An Overview. AI Magazine, 57-70
+- Cabena, P., Hadjinian, P., Stadler, R., Verhees, J., & Zanasi, A. (1998). Discovering Data Mining From Concept to Implemantation. New Jersey: Prentice Hall.
+- Jacobs, P. (1999). Data Mining: What General Managers Need to Know. Harvard Management Update, 8-10.
+- Kittler, R. & Wang, W. (1999). The Emerging Role for Data Mining. Solid State Technology, 45-58.
+- Özekes, S.,& Çamurcu, Y. (2003). Veri Madencilğinde Karar Ağaçları Yöntemi Uygulaması. Bilgi Teknolojileri Kongresi II. Denizli: Pamukkale Üniversitesi.
+- Han, J. & Kamber, M. (2006). Data Mining: Concepts and Techniques. USA: Morgan Kaufmann Publishers, Elsevier.
+- Martínez-Muñoz G, Suárez A. Using boosting to prune bagging ensembles. Pattern Recognition Letters 2007;28:156-65.
+- Akpınar H. Veri tabanlarında bilgi keşfi ve veri madenciliği. İ.Ü. İşletme Fakültesi Dergisi 2000;29:1-22.
+- Fayyad U, Stolorz P. Data mining and KDD: Promise and challenges. Future Generation Computer Systems 1997;13:99-115.
+- Özekes S. Veri madenciliği modelleri ve uygulama alanları. İstanbul Ticaret Üniversitesi Dergisi 2003;3:65-82.
+- Ramkumar GD, Swami A. Clustering Data Without Distance Functions. IEEE Bulletin of the Technical Committee on Data Engineering 1998;21(1):9-14.
+
+## İnternet kaynakları
+
+- www.slideshare.net, erişim tarihi: 15 Mart 2025
+- http://www.tuik.gov.tr/Start.do , 15 Mart 2025
+- www.emarketer.com , 15 Mart 2025
+- www.marka-marka.org, 15 Mart 2025
+- www.blog.milliyet.com.tr 15 Mart 2025
+- www.twitter.nedir.com, 15 Mart 2025
